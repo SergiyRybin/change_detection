@@ -1,0 +1,9 @@
+### Перевірка бекенду
+GET http://localhost:3000/api/health
+
+### Висновок
+GET http://localhost:3000/api/analysis
+
+### Пряма перевірка токена Cropwise (вставте токен лише на час перевірки, не комітьте)
+GET https://operations.cropwise.com/api/v3/fields
+X-User-Api-Token: ВАШ_ТОКЕН
